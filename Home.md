@@ -1,8 +1,12 @@
 ### Project Purpose
 This project was completed for EE5900: Introduction to Robotics, at Michigan Tech. The goals were as follows:
+
 •	Finally interface with a real life Jackal robot.
+
 •	Create a URDF model of the SICK 2XX LIDAR.
+
 •	Integrate the SICK LIDAR and publish the scan data in a proper frame.
+
 •	Autonomously navigate and map a floor in the EERC (7 or 8).
 
 ### Approach and Implementation

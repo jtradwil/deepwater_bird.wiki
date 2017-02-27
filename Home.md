@@ -16,7 +16,7 @@ The addition of the LIDAR to the robot model was done by creating a new URDF fil
 
 Integrating the LIDAR was done with the use of the sicktoolbox_wrapper. Running the node from our launch file and setting the port and baud parameters was all that was required. The default frame is called simply “laser” and by calling our LIDAR body link “laser” we avoided having to define an additional transform.
 
-To autonomously navigate the floor of the EERC we used a modified algorithm from the “Autonomous Map Building” project. This algorithm was originally developed by Derek Chopp, Akhil Kurup, and myself, James Radwill. During the navigation of the EERC rosbag is used to log the /tf and /scan topics. This file can be played back offline to produce a map of the floor.
+To autonomously navigate the floor of the EERC we used a modified algorithm from the “Autonomous Map Building” project. This algorithm was originally developed by Derek Chopp, Akhil Kurup, and myself, James Radwill. During the navigation of the EERC rosbag is used to log the /tf and /scan topics. This file can be played back, offline to produce a map of the floor such as the one below.
 
 ![](https://github.com/jtradwil/deepwater_bird/blob/master/map.JPG)
 

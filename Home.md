@@ -18,7 +18,7 @@ Integrating the LIDAR was done with the use of the sicktoolbox_wrapper. Running 
 
 To autonomously navigate the floor of the EERC we used a modified algorithm from the “Autonomous Map Building” project. This algorithm was originally developed by Derek Chopp, Akhil Kurup, and myself, James Radwill. During the navigation of the EERC rosbag is used to log the /tf and /scan topics. This file can be played back offline to produce a map of the floor.
 
-[[map.JPG]]
+[[https://github.com/jtradwil/deepwater_bird.git/map.JPG]]
 
 ### Credit
 The integration and development tasks were broken down as follow:

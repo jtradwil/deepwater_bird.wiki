@@ -58,17 +58,26 @@ The jackal will need to be restarted at this point in order to use the URDF file
 Start a screen, build the workspace and source the setup file.
 
 `screen`
+
 `cd <your directory>/deepwater_bird/lab_five_ws`
+
 `catkin_make`
+
 `source ./devel/setup.bash`
 
-Finally to launch the project roslaunch the launch the launch file.
+Finally to launch the project roslaunch the launch file.
+
 `roslaunch jackal_drive lab_five.launch`
 
 If you want to view the Jackal in RVIZ on a local machine you will have to clone the repository, build the package, and source the setup file in a similar fashion as described above. Additionally, you will need to source the remote-jackal.sh file. This is located at `deepwater_bird/lab_five` and is configured for the course's vmware image. After all this you can simply launch RVIZ.
 
 `roslaunch jackal_viz view_robot.launch`
 
-The project will run until completion of the navigation script at which time all of the nodes will be terminated.
-In the bags folder within jackal_drive package, there will be nav.bag file. Copy this to your local machine. There is a second launch file to play back the bag and make a map. Execute this in a new terminal with a local roscore. The map will be generated in the maps folder.
+The project will run until completion of the navigation script, which is currently configured for 10 minutes.
+
+In the bags folder within jackal_drive package, there will be nav.bag file. Copy this to your local machine in the same location within the project directory. There is a second launch file to play back the bag and make a map. Execute this in a new terminal, so that it doesn't attempt to use the jackal as the ROS master.
+
+`roslaunch jackal_drive lab_five_replay.launch`
+
+The map will be generated in the maps folder in the jackal_drive package.
 

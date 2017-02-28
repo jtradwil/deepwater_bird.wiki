@@ -25,7 +25,7 @@ Integrating the LIDAR was done with the use of the sicktoolbox_wrapper. Running 
 
 ###Navigation and Mapping
 
-To autonomously navigate the floor of the EERC we used a modified algorithm from the “Autonomous Map Building” project. This algorithm was originally developed by Derek Chopp, Akhil Kurup, and myself, James Radwill. The algorithm works quite simply. If the robot approaches an obstacle head on it will rotate until the path is free. If it approaches an obstacle on its side, it turns the other way. And if the path ahead is free it will proceed forward with a slight random angular velocity to cause a meandering effect. During the navigation of the EERC rosbag is used to log the /tf and /scan topics. This file can be played back, offline to produce a map of the floor such as the one below.
+To autonomously navigate the floor of the EERC we used a modified algorithm from the “Perception: Map Building” project. This algorithm was originally developed by Derek Chopp, Akhil Kurup, and myself, James Radwill. The algorithm works quite simply. If the robot approaches an obstacle head on it will rotate until the path is free. If it approaches an obstacle on its side, it turns the other way. And if the path ahead is free it will proceed forward with a slight random angular velocity to cause a meandering effect. During the navigation of the EERC rosbag is used to log the /tf and /scan topics. This file can be played back, offline to produce a map of the floor such as the one below.
 
 ![](https://github.com/jtradwil/deepwater_bird/blob/master/map.JPG)
 

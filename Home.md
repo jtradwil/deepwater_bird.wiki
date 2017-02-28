@@ -29,7 +29,7 @@ To autonomously navigate the floor of the EERC we used a modified algorithm from
 
 ![](https://github.com/jtradwil/deepwater_bird/blob/master/map.JPG)
 
-# Credit
+# Credit and Contributions
 The integration and development tasks were broken down as follow:
 
 Aswin Jayaprakash: Developed and tested the bagging and mapping portion of the project.

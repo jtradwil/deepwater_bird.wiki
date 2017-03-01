@@ -41,11 +41,22 @@ James Radwill (Team Leader): Developed the URDF description of the LIDAR, integr
 The navigation script was originally developed by Derek Chopp, Akhil Kurup, and James Radwill.
 
 # Installation and Operation
-To run this project, after ssh-ing into the robot, clone this repository to one of the Michigan Tech Jackals.
+Add the following lines to etc/hosts on the development workstation. These define the static IPs of the jackals to which you have to connect to.
+
+    # MTU Clearpath Jackals
+    141.219.120.40 jackal1
+    141.219.120.43 jackal2
+    141.219.120.41 jackal3
+    141.219.120.42 jackal4
+    141.219.120.44 jackal5
+
+Once added, you can SSH into the robot using the command
 
 `ssh rsestudent@jackalx`
 
 Where x is the jackal ID number
+
+Clone the project repository into the jackal you just connected to
 
 `git clone https://github.com/jtradwil/deepwater_bird.git`
 
